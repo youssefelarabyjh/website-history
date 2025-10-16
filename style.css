@@ -1,0 +1,110 @@
+ body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: url(images/images.jfif);
+        width: 100%;
+        height: auto;
+    }
+
+    section {
+      max-width: 1200px; /* عرض القسم */
+      margin: 50px auto; /* يبعد القسم عن حواف الصفحة */
+        padding: 20px;
+      /* background: #fff; */
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    video {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+        display: block;
+          box-shadow: 0 8px 20px rgba(253, 255, 252, 0.25);
+    }
+
+
+    /* Navbar container */
+    nav {
+        width: 100%;
+        background-color: #b9935a;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 20px;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 1000;
+    }
+
+    /* Logo */
+    .logo {
+        color: #fff;
+        font-size: 1.5rem;
+        font-weight: bold;
+        letter-spacing: 1px;
+    }
+
+    /* Links container */
+    .nav-links {
+        display: flex;
+        gap: 20px;
+    }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #2b2b2b;
+    }
+
+    /* Hamburger menu */
+    .menu-icon {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .menu-icon span {
+      height: 3px;
+      width: 25px;
+      background: #fff;
+      margin: 3px;
+      border-radius: 2px;
+      transition: 0.3s;
+      padding-right: 10px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .nav-links {
+        position: absolute;
+        top: 60px;
+        right: 0;
+        background: #b9935a;
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+        display: none;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .menu-icon {
+        display: flex;
+      }
+    }
+
+    @media (max-width: 768px) {
+      section {
+        margin: 20px;
+        padding: 10px;
+      }
+    }
